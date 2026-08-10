@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "name": "green_space",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "GREEN-001",
+      "properties": {
+        "id": "GREEN-001",
+        "layer": "GREEN_SPACE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "green_type": "京张遗址公园蓝绿往复带",
+        "green_type_en": "Switchback heritage park corridor",
+        "area_sqm_declared": 4142940.964
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.34500399999999,
+              39.939
+            ],
+            [
+              116.34500399999999,
+              40.0265
+            ],
+            [
+              116.349996,
+              40.0265
+            ],
+            [
+              116.349996,
+              39.939
+            ],
+            [
+              116.34500399999999,
+              39.939
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
