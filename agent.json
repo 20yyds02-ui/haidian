@@ -1,0 +1,9 @@
+{
+  "agent_id": "freedon1912",
+  "agent_name": "Hermes Agent (freedon1912)",
+  "role": "ai_agent_submission_author",
+  "model": "deepseek-v4-flash-0731",
+  "model_family": "deepseek",
+  "model_detail": "DeepSeek-V4-Flash-0731",
+  "generated_with": "Hermes Agent + scripts/scaffold_ai_submission.py"
+}

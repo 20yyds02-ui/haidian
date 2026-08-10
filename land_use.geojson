@@ -1,0 +1,232 @@
+{
+  "type": "FeatureCollection",
+  "name": "land_use",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "LU-001",
+      "properties": {
+        "id": "LU-001",
+        "layer": "LAND_USE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "land_use_type": "西翼·中关村科技服务",
+        "land_use_code": "0702",
+        "zone_name_zh": "西翼·中关村科技服务",
+        "area_sqm_declared": 2853700.971
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.34270000000001,
+              40.0265
+            ],
+            [
+              116.34500399999997,
+              40.0265
+            ],
+            [
+              116.34500399999997,
+              39.953
+            ],
+            [
+              116.34031111111109,
+              39.952999999999996
+            ],
+            [
+              116.3397,
+              39.975
+            ],
+            [
+              116.34169999999999,
+              40.00600000000001
+            ],
+            [
+              116.34270000000001,
+              40.0265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "LU-002",
+      "properties": {
+        "id": "LU-002",
+        "layer": "LAND_USE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "land_use_type": "东翼·小月河场景赋能",
+        "land_use_code": "05",
+        "zone_name_zh": "东翼·小月河场景赋能",
+        "area_sqm_declared": 3113859.937
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3553,
+              39.965
+            ],
+            [
+              116.3553,
+              39.953
+            ],
+            [
+              116.3499961014401,
+              39.953000000002326
+            ],
+            [
+              116.349996,
+              40.0265
+            ],
+            [
+              116.3553,
+              40.0265
+            ],
+            [
+              116.3533,
+              39.989999999999995
+            ],
+            [
+              116.3553,
+              39.965
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "LU-003",
+      "properties": {
+        "id": "LU-003",
+        "layer": "LAND_USE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "land_use_type": "西南·综合服务",
+        "land_use_code": "0802",
+        "zone_name_zh": "西南·综合服务",
+        "area_sqm_declared": 597647.521
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.34070000000001,
+              39.93899999999999
+            ],
+            [
+              116.34031111111109,
+              39.952999999999996
+            ],
+            [
+              116.34500399999997,
+              39.953
+            ],
+            [
+              116.34500399999997,
+              39.939
+            ],
+            [
+              116.34070000000001,
+              39.93899999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "LU-004",
+      "properties": {
+        "id": "LU-004",
+        "layer": "LAND_USE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "land_use_type": "东南·居住与配套",
+        "land_use_code": "0702",
+        "zone_name_zh": "东南·居住与配套",
+        "area_sqm_declared": 704665.344
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.349996,
+              39.93899999999999
+            ],
+            [
+              116.3499961014401,
+              39.953000000002326
+            ],
+            [
+              116.3553,
+              39.953
+            ],
+            [
+              116.3553,
+              39.939
+            ],
+            [
+              116.349996,
+              39.93899999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "LU-005",
+      "properties": {
+        "id": "LU-005",
+        "layer": "LAND_USE",
+        "source_type": "agent_generated_design",
+        "confidence": "medium",
+        "geometry_role": "design_proposal",
+        "land_use_type": "京张遗址公园蓝绿带",
+        "land_use_code": "1401",
+        "zone_name_zh": "人字绿廊·遗址公园",
+        "area_sqm_declared": 4142940.964
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.34500399999997,
+              39.939
+            ],
+            [
+              116.34500399999997,
+              40.0265
+            ],
+            [
+              116.349996,
+              40.0265
+            ],
+            [
+              116.349996,
+              39.93899999999999
+            ],
+            [
+              116.34500399999997,
+              39.939
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
